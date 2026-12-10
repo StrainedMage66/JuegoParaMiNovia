@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96108ef5834876143a1ba552cc292ed4, type: 3}
+  m_Name: MainLocalizationTable
+  m_EditorClassIdentifier: 
+  entries:
+  - key: BTN_START
+    spanish: Jugar
+    english: Play
+  - key: BTN_SETTINGS
+    spanish: Ajustes
+    english: Settings
+  - key: BTN_CREDITS
+    spanish: "Cr\xE9ditos"
+    english: Credits
+  - key: BTN_EXIT
+    spanish: Salir
+    english: Exit
+  - key: BTN_RESUME
+    spanish: Continuar
+    english: Resume
+  - key: BTN_RETRY
+    spanish: Volver a jugar
+    english: Play Again
+  - key: BTN_MENU
+    spanish: "Men\xFA Principal"
+    english: Main Menu
+  - key: LOADING_MSG
+    spanish: Preparando el picnic...
+    english: Setting up the picnic...
+  - key: DICE_1_TITLE
+    spanish: "\xA1Nubes de lluvia!"
+    english: Rain Clouds!
+  - key: DICE_1_HINT
+    spanish: "Esp\xE1ntalas con A antes de que arruinen el pinic"
+    english: Scare them with A before they ruin the picnic
+  - key: DICE_2_TITLE
+    spanish: "\xA1Ardillas pordoquier!"
+    english: Squirrels everywhere!
+  - key: DICE_2_HINT
+    spanish: "Al\xE9jalas de la canasta con A"
+    english: Chase them away from the basket with A
+  - key: DICE_3_TITLE
+    spanish: Ramo de margaritas
+    english: Daisy Bouquet
+  - key: DICE_3_HINT
+    spanish: "Recoge las flores y ll\xE9valas al florero"
+    english: Pick the flowers and bring them to the vase
+  - key: DICE_4_TITLE
+    spanish: Cosecha de fresas
+    english: Strawberry Harvest
+  - key: DICE_4_HINT
+    spanish: Junta las fresas dulces para el plato
+    english: Gather sweet strawberries for the plate
+  - key: DICE_5_TITLE
+    spanish: "\xA1Viento violento!"
+    english: Gust of Wind!
+  - key: DICE_5_HINT
+    spanish: Devuelve los cojines y vasos a la manta
+    english: Return cushions and cups to the blanket
+  - key: DICE_6_TITLE
+    spanish: "\xA1Atrapa a los Michis y Ranitas!"
+    english: Catch the cats and frogs!
+  - key: DICE_6_HINT
+    spanish: Atrapa a los 4 gatitos y 2 ranitas con A
+    english: Catch all 4 kittens and the little frogs with A
+  - key: VOUCHER_1
+    spanish: Algo ira aqui pero en la version terminada del juegini para no darle
+      cringe jajajaja
+    english: 'Something will be writen here in the future '
+  - key: VOUCHER_2
+    spanish: Algo ira aqui pero en la version terminada del juegini para no darle
+      cringe jajajaja
+    english: 'Something will be writen here in the future '
+  - key: VOUCHER_3
+    spanish: Algo ira aqui pero en la version terminada del juegini para no darle
+      cringe jajajaja
+    english: 'Something will be writen here in the future '
+  - key: VOUCHER_4
+    spanish: Algo ira aqui pero en la version terminada del juegini para no darle
+      cringe jajajaja
+    english: 'Something will be writen here in the future '
+  - key: VOUCHER_5
+    spanish: Algo ira aqui pero en la version terminada del juegini para no darle
+      cringe jajajaja
+    english: 'Something will be writen here in the future '
+  - key: VOUCHER_6
+    spanish: Algo ira aqui pero en la version terminada del juegini para no darle
+      cringe jajajaja
+    english: 'Something will be writen here in the future '
+  - key: BTN_BACK
+    spanish: Volver
+    english: Back
+  - key: LBL_MUSIC
+    spanish: "M\xFAsica"
+    english: Music
+  - key: LBL_SFX
+    spanish: Efectos
+    english: SFX
+  - key: LBL_LANG
+    spanish: Idioma
+    english: Language

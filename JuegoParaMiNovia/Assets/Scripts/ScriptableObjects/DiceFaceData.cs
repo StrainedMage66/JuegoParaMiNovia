@@ -12,8 +12,9 @@ public class DiceFaceData : ScriptableObject
     [Header("Configuración del Evento")]
     public GameObject spawnPrefab;
     public int baseTargetCount = 3;
+    public GameObject bonusPrefab;
+    public int bonusTargetCount = 0;
     public int pointsPerTarget = 150;
-    [Tooltip("True para nubes/ardillas que atacan la manta; False para ítems o notas.")]
     public bool isThreat = false;
     public float moveSpeed = 2.5f;
 

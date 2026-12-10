@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21f72ec7ee1e57847996970acfb920d0, type: 3}
+  m_Name: Face_3_Daisies
+  m_EditorClassIdentifier: 
+  faceNumber: 3
+  eventTitleKey: DICE_3_TITLE
+  eventHintKey: DICE_3_HINT
+  faceIcon: {fileID: 0}
+  spawnPrefab: {fileID: 6990995627942375350, guid: dd029b1cca572c140b3638334e5bb318, type: 3}
+  baseTargetCount: 3
+  bonusPrefab: {fileID: 0}
+  bonusTargetCount: 0
+  pointsPerTarget: 150
+  isThreat: 0
+  moveSpeed: 0
+  targetEulerAngles: {x: 0, y: 0, z: -90}
